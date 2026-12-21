@@ -206,7 +206,7 @@ Users are encouraged to consider the ethical implications of their analyses and 
 ---
 ## Contact
 
-For any questions or concerns, please open an issue in this repository or contact *mughees* at `ahmad54@uwindsor.ca`
+For any questions or concerns, please open an issue in this repository or contact *mughees* at `ahmadmughees@outlook.com`
 
 ## Acknowledgement
 
